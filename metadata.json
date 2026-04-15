@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Food Photographer",
+  "description": "Generate high-end, realistic food photography from your restaurant menu using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["image-generation"]
+}
